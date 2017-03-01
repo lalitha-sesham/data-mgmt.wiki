@@ -1,5 +1,25 @@
 # Exploring frequency distributions
 
-## test 
+## About Data set
+Boston Housing dataset was taken from the StatLib library which is maintained at Carnegie Mellon University. It was created by “Harrison, D. and Rubinfeld, D.L.”, for studying impact of clean air on House value.This data concerns housing values in suburbs of Boston.
 
-[week2-assignment-python-notebook](data-mgmt/BostonHousing_EDA-wk2.ipynb)
+** This data set has 506 rows of data with 14 features.** There are no missing values in the data.
+## Research Question
+As part of my research, I’m interested in seeing the correlation between house value  and
+a) Proximity from schools, employment centres  
+b) Pollution levels and
+c) Social status
+
+## Feature selection
+Out of 14 available features, one response variable  and seven explanatory variables  are considered for further study.
+**Response variable**
+MDEV     Median value of owner-occupied homes in $1000’s
+
+**Explanatory Variables**  
+NOX       nitric oxides concentration (parts per 10 million) 
+DIS       weighted distances to five Boston employment centres
+RAD       index of accessibility to radial highways
+PTRATIO  pupil-teacher ratio by town
+LSTAT    % lower status of the population
+AGE       proportion of owner-occupied units built prior to 1940
+RM        average number of rooms per dwelling
