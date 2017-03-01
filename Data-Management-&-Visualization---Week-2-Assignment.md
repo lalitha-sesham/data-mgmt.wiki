@@ -15,13 +15,19 @@ c) Social status
 Out of 14 available features,_** one response variable  and seven explanatory variables**_  are considered for further study.
 
 **Response variable**
-MDEV    Median value of owner-occupied homes in $1000’s
+
+Variable | Significance
+---------|--------------
+MDEV  |  Median value of owner-occupied homes in $1000’s
 
 **Explanatory Variables**  
-+ NOX       nitric oxides concentration (parts per 10 million) 
-+ DIS       weighted distances to five Boston employment centres
-+ RAD       index of accessibility to radial highways
-+ PTRATIO   pupil-teacher ratio by town
-+ LSTAT     % lower status of the population
-+ AGE       proportion of owner-occupied units built prior to 1940
-+ RM        average number of rooms per dwelling
+
+Variable | Significance
+---------|--------------
++ NOX  |  nitric oxides concentration (parts per 10 million) 
++ DIS  |  weighted distances to five Boston employment centres
++ RAD  |  index of accessibility to radial highways
++ PTRATIO  |  pupil-teacher ratio by town
++ LSTAT  |  % lower status of the population
++ AGE  |  proportion of owner-occupied units built prior to 1940
++ RM  |  average number of rooms per dwelling
