@@ -44,6 +44,7 @@ RAD is an index of accessibility to radial highways. This captures locational ad
 Hence this should be positively correlated to house value.
 
 **Frequency ditribution of RAD feature**
+
 Value  |  Count  |  frequency % 
 -------|---------|--------------		
 1  |  20  |  0.039526
@@ -62,6 +63,7 @@ Looking at the frequency ditribution, around 44% of the tracts are having RAD va
 CHAS indicates if tract is bound by Charles River or not. It is expected that places surrounded by rivers have higher house value.
 
 Frequency ditribution of CHAS feature
+
 Value  |  Count  |  frequency % 
 -------|---------|--------------
 0  |  471  |  0.93083
@@ -73,6 +75,7 @@ Looking at frequency distribution, it is visible that only 7% of the sample data
 
 
 **Frequency ditribution of RM_ABS feature**
+
 Value  |  Count  |  frequency % 
 -------|---------|--------------		
 4  |  5 |  0.009881
@@ -87,7 +90,9 @@ Around 62 % of the houses have 6 rooms  and 25 % have 7 rooms.
 PTRATIO refers to pupil - Teacher ratio . The lower it is, the better education is. Parents who can afford, prefer lower PTRATIO and houses in such areas would be comparatively expensive
 
 **Frequency ditribution of PTRATIO_ABS feature**
+
 Value  |  Count  |  frequency % 
+-------|---------|--------------
 13  |  15  |  0.029644
 14  |  2  |  0.003953
 15  |  58  |  0.114625
