@@ -12,7 +12,7 @@ b) Pollution levels and
 c) Social status
 
 ## Feature selection
-Out of 14 available features,_** one response variable  and seven explanatory variables**_  are considered for further study.
+Out of 14 available features,_**one response variable  and seven explanatory variables**_  are considered for further study.
 
 **Response variable**
 
