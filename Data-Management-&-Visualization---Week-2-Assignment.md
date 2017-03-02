@@ -38,7 +38,7 @@ AGE  |  proportion of owner-occupied units built prior to 1940
 Out of the eight  explanatory features, RAD and CHAS are categoric variables. 
 RM and PTRATIO are average values but I believe by looking at frequency distributions of their values after rounding them off to nearest integer, useful insights can be taken.
 
-**Feature 1 - "RAD"**
+### Feature 1 - "RAD"
 
 RAD is an index of accessibility to radial highways. This captures locational advantages besides nearness to workplace.
 Hence this should be positively correlated to house value.
@@ -59,7 +59,7 @@ Value  |  Count  |  frequency %
 
 Looking at the frequency ditribution, around 44% of the tracts are having RAD value {4,5} and 26% have RAD value 24.
 
-**Feature 2 - "CHAS"**
+###Feature 2 - "CHAS"
 CHAS indicates if tract is bound by Charles River or not. It is expected that places surrounded by rivers have higher house value.
 
 Frequency ditribution of CHAS feature
@@ -74,7 +74,7 @@ Value  |  Count  |  frequency %
 Looking at frequency distribution, it is visible that only 7% of the sample data is bound by Charles River. In further studies, I would like to see if this variable impacts house value positively or not , and if yes, how stroong the impact is.
 
 
-**Feature 3 - "RM_ABS "**
+###Feature 3 - "RM_ABS"
 **Frequency ditribution of RM_ABS feature**
 
 Value  |  Count  |  frequency % 
@@ -88,7 +88,7 @@ Value  |  Count  |  frequency %
 
 Around 62 % of the houses have 6 rooms  and 25 % have 7 rooms. 
 
-**Feature 4 - "PTRATIO_ABS "**
+###Feature 4 - "PTRATIO_ABS "
 
 PTRATIO refers to pupil - Teacher ratio . The lower it is, the better education is. Parents who can afford, prefer lower PTRATIO and houses in such areas would be comparatively expensive
 PTRATIO_ABS is a feature derived from PTRATIO, by rounding off PTRATIO to nearest integer.
