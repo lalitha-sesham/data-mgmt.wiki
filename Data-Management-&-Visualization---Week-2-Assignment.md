@@ -24,10 +24,11 @@ MDEV  |  Median value of owner-occupied homes in $1000’s
 
 Variable | Significance
 ---------|--------------
-+ NOX  |  nitric oxides concentration (parts per 10 million) 
-+ DIS  |  weighted distances to five Boston employment centres
-+ RAD  |  index of accessibility to radial highways
-+ PTRATIO  |  pupil-teacher ratio by town
-+ LSTAT  |  % lower status of the population
-+ AGE  |  proportion of owner-occupied units built prior to 1940
-+ RM  |  average number of rooms per dwelling
+NOX  |  nitric oxides concentration (parts per 10 million)
+RAD  |  index of accessibility to radial highways
+CHAS  |  Charles River dummy variable (= 1 if tract bounds river; 0 otherwise)
+DIS  |  weighted distances to five Boston employment centres
+PTRATIO  |  pupil-teacher ratio by town
+LSTAT  |  % lower status of the population
+RM  |  average number of rooms per dwelling
+AGE  |  proportion of owner-occupied units built prior to 1940
