@@ -1,5 +1,6 @@
 # Exploring frequency distributions
 
+Code is placed at [python notebook](https://github.com/lalitha-sesham/data-mgmt/blob/master/BostonHousing_EDA-wk2.ipynb)
 ## About Data set
 Boston Housing dataset was taken from the StatLib library which is maintained at Carnegie Mellon University. It was created by “Harrison, D. and Rubinfeld, D.L.”, for studying impact of clean air on House value.This data concerns housing values in suburbs of Boston.
 
