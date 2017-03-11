@@ -41,7 +41,7 @@ AGE  |  proportion of owner-occupied units built prior to 1940
 
 ##Frequency Distributions
 
-Out of the eight  explanatory features, Frequency distributions for categoric variables - RAD and CHAS were looked at as part of week2 assignment. In addition, frequency distributions for managed variables - RM_ABS and PT_RATIO_ABS , which were derived from RM and PT_RATIO by rounding them off to nearest integer, were also discussed there.
+Out of the eight  explanatory features, RAD and CHAS are categoric variables and hence frequency distributions were obtained directly.
 
 ### Feature 1 - "RAD"
 
@@ -78,6 +78,9 @@ Value  |  Count  |  frequency %
 
 Looking at frequency distribution, it is visible that only 7% of the sample data is bound by Charles River. In further studies, I would like to see if this variable impacts house value positively or not , and if yes, how stroong the impact is.
 
+## Managed variables
+
+The variable "RM" has its values spread between 3 and 9. I believe it would be more meaningful to consider a value rounded off to nearest integer. So introduced a manged variable RM_ABS
 
 ###Feature 3 - "RM_ABS"
 **Frequency distribution of RM_ABS feature**
@@ -113,3 +116,4 @@ PTRATIO_ABS is a feature derived from PTRATIO, by rounding off PTRATIO to neares
 | 21    | 54    | 0.106719    |
 | 22    | 2     | 0.003953    |
 From above stats, we can see that around 70 % of the data has PTRATIO_ABS between 18 and 21.
+
