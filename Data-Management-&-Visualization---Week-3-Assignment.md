@@ -122,8 +122,8 @@ AGE variable indicates the proportion of owner-occupied units built prior to 194
 
 For converting AGE variable into categoric variable, data has been binned into 4 buckets and the values are stored as new managed variable - AGE_GRP
 
-bins=[0,25,50,75,100]
-age_grp=["ultra-modern","modern","old","very-old"]
+`bins=[0,25,50,75,100]`
+`age_grp=["ultra-modern","modern","old","very-old"]`
 
 For example, if a tract(colony) has 80% of the houses built prior to 1940, this will be binned as "very-old"
 **Frequency distribution of AGE_GRP feature**
@@ -144,8 +144,8 @@ LSTAT is the % of Low status population. The higher LSTAT is, the lower should b
 
 From actual LSTAT values, its observed that LSTAT is a continuous variable with max value being ~38%. This has been binned into 4 buckets and stored into a new managed variable - LSTAT_GRP.
 
-bins=[0,10,20,30,100]
-lstat_grp=["lt_10","10_to_20","20_to_30","gt_30"]
+`bins=[0,10,20,30,100]`
+`lstat_grp=["lt_10","10_to_20","20_to_30","gt_30"]`
 
 **Frequency distribution of LSTAT_GRP feature**
 
