@@ -117,3 +117,43 @@ PTRATIO_ABS is a feature derived from PTRATIO, by rounding off PTRATIO to neares
 | 22    | 2     | 0.003953    |
 From above stats, we can see that around 70 % of the data has PTRATIO_ABS between 18 and 21.
 
+###Feature 5 - "AGE_GRP"
+AGE variable indicates the proportion of owner-occupied units built prior to 1940. That means its an indicator of how old or how modern a tract or colony is. This is a continuous variable.
+
+For converting AGE variable into categoric variable, data has been binned into 4 buckets and the values are stored as new managed variable - AGE_GRP
+
+bins=[0,25,50,75,100]
+age_grp=["ultra-modern","modern","old","very-old"]
+
+For example, if a tract(colony) has 80% of the houses built prior to 1940, this will be binned as "very-old"
+**Frequency distribution of AGE_GRP feature**
+
+| Value        | Count | frequency % |
+|--------------|-------|-------------|
+| very-old     | 262   | 0.517787    |
+| old          | 97    | 0.1917      |
+| modern       | 98    | 0.193676    |
+| ultra-modern | 49    | 0.096838    |
+
+From frequency distributions, it is observed that more than 51% of the tracts are very old and only 30 % of the tracts have atleast 50% of the houses built after 1940. These might be of higher house values. 
+
+
+###Feature 6 - "LSTAT_GRP"
+
+LSTAT is the % of Low status population. The higher LSTAT is, the lower should be the house value in that tract.
+
+From actual LSTAT values, its observed that LSTAT is a continuous variable with max value being ~38%. This has been binned into 4 buckets and stored into a new managed variable - LSTAT_GRP.
+
+bins=[0,10,20,30,100]
+lstat_grp=["lt_10","10_to_20","20_to_30","gt_30"]
+
+**Frequency distribution of LSTAT_GRP feature**
+
+| Value    | Count | frequency % |
+|----------|-------|-------------|
+| lt_10    | 219   | 0.432806    |
+| 10_to_20 | 213   | 0.420949    |
+| 20_to_30 | 62    | 0.12253     |
+| gt_30    | 12    | 0.023715    |
+
+It is observed that around 43% of the tracts have < 10 % of lower status population. Also, only 2.3% of the tracts / colonies have lower status population % > 30 %. These tracts should be having lesser housing value.
