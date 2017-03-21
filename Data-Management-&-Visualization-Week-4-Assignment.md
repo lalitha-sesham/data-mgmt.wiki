@@ -9,7 +9,7 @@ The "Census Tract" is an area roughly equivalent to a neighborhood established b
 
 **This data set has 506 rows of data with 14 attributes.** There are no missing values in the data.
 
-## Research Question
+##Research Question
 As part of current assignment, I’m interested in seeing the correlation between house value  and
 a) Proximity from schools, employment centres  
 b) Pollution levels
